@@ -47,14 +47,23 @@
     {
         "id":  "0.5",
         "name":  "FY Youtube",
-        "pkgName":  "com.fatih.fytube",
+        "pkgName":  "com.fatih.fysmarttube",
         "description":  "FY Youtube",
         "iconUrl":  "https://raw.githubusercontent.com/fymcontroller-ux/FY-Store/main/icons/fytube.png",
-        "downloadUrl":  "https://github.com/fymcontroller-ux/FY-Store/releases/download/v1.0/fyt.bin",
-        "version":  "78"
+        "downloadUrl":  "https://github.com/fymcontroller-ux/FY-Store/releases/download/v1.0/fyst.bin",
+        "version":  "1"
     },
     {
         "id":  "0.6",
+        "name":  "FY Kamera",
+        "pkgName":  "com.fatih.fycamera",
+        "description":  "FY Kamera Kayıt",
+        "iconUrl":  "https://raw.githubusercontent.com/fymcontroller-ux/FY-Store/main/icons/fycamera.png",
+        "downloadUrl":  "https://github.com/fymcontroller-ux/FY-Store/releases/download/v1.0/fyc.bin",
+        "version":  "1"
+    },
+    {
+        "id":  "0.7",
         "name":  "FY Youtube Music",
         "pkgName":  "com.fatih.fytubemusic",
         "description":  "FY Youtube Music",
