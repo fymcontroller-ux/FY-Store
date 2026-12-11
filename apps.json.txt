@@ -46,7 +46,7 @@
     },
     {
         "id":  "0.5",
-        "name":  "FY Youtube",
+        "name":  "FY Youtube (Yeni)",
         "pkgName":  "com.fatih.fysmarttube",
         "description":  "FY Youtube",
         "iconUrl":  "https://raw.githubusercontent.com/fymcontroller-ux/FY-Store/main/icons/fytube.png",
